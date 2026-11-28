@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0001-two-sum/) | Easy |
+| [0014-longest-common-prefix](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0033-search-in-rotated-sorted-array](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0034-find-first-and-last-position-of-element-in-sorted-array/) | Medium |
@@ -192,6 +193,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0014-longest-common-prefix/) | Easy |
 | [0022-generate-parentheses](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0022-generate-parentheses/) | Medium |
 | [0125-valid-palindrome](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0125-valid-palindrome/) | Easy |
 | [0387-first-unique-character-in-a-string](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0387-first-unique-character-in-a-string/) | Easy |
@@ -397,4 +399,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [1934-confirmation-rate](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/1934-confirmation-rate/) | Medium |
 | [1978-employees-whose-manager-left-the-company](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/1978-employees-whose-manager-left-the-company/) | Easy |
 | [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/2356-number-of-unique-subjects-taught-by-each-teacher/) | Easy |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/ChahatModi18/Leetcode-DSA-Solutions-C-/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
