@@ -20,3 +20,11 @@ public:
 // min(first.size(), last.size()) : Because the two strings might have different lengths.
 // first[i] != last[i] : Checks whether characters at the same index are different.
 // ans += first[i] : Adds the matching character to the answer.
+
+/* This is a for loop that compares characters of the two strings one by one.
+Let's divide it into three parts.
+for(int i = 0; i < min(first.size(), last.size()); i++)
+Part	Meaning
+int i = 0	Start from index 0
+i < min(...)	Continue until the shorter string's length
+*/
