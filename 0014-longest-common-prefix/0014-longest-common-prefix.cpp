@@ -27,4 +27,10 @@ for(int i = 0; i < min(first.size(), last.size()); i++)
 Part	Meaning
 int i = 0	Start from index 0
 i < min(...)	Continue until the shorter string's length
+
+Their purpose:
+1. Pick the first and last strings after sorting.
+2. Find the shorter string's length.
+3. Compare both strings from index 0.
+4. Stop when characters differ.
 */
