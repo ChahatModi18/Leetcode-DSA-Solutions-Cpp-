@@ -1,6 +1,5 @@
 # Write your MySQL query statement below
 # Find the number of unique active users for each day during the 30-day period ending on 2019-07-27.
-
 select activity_date as day,
 count(distinct user_id) as active_users 
 from activity
