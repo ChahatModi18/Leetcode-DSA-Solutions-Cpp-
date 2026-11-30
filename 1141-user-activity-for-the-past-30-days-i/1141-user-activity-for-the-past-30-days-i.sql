@@ -18,6 +18,8 @@ This is not the intended filtering condition. You're calculating a date, but you
 */
 
 
+
+
 /*
 SELECT activity_date AS day,
        COUNT(DISTINCT user_id) AS active_users
